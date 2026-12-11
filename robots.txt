@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://max-frio-karlos9.vercel.app/sitemap.xml
